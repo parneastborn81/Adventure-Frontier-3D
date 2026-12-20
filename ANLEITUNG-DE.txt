@@ -1,0 +1,27 @@
+ADVENTURE FRONTIER - OFFLINE LEGENDS | 3D ANDROID STARTER
+
+Was enthalten ist:
+- Echtes 3D-Projekt mit Godot 4.3 (prozedurale 3D-Welt, Spielerfigur, Gegner)
+- Third-Person-Kamera
+- Touch-Steuerkreuz und Angriffsbutton
+- XP, Levelsystem bis 250 und lokaler Spielstand
+- Android-Export-Konfiguration
+- GitHub Actions Workflow für den APK-Cloud-Build
+
+WICHTIG:
+Dies ist ein erster spielbarer 3D-Prototyp, noch nicht das vollständige MMORPG.
+Die APK wurde hier noch NICHT gebaut. Der Workflow erstellt sie in GitHub Actions.
+
+APK ohne PC bauen:
+1. Auf dem Handy github.com öffnen und kostenlos anmelden.
+2. Neues Repository erstellen, z.B. Adventure-Frontier-3D.
+3. ZIP entpacken (Dateien-App / Archiv-App) und den Projektinhalt in das Repository hochladen.
+   Wichtig: Auch den versteckten Ordner .github mit hochladen.
+4. Im Repository auf Actions gehen und "Build Android APK" starten (Run workflow).
+5. Nach erfolgreichem Lauf den Workflow öffnen, unten bei Artifacts
+   "Adventure-Frontier-Android-APK" antippen und herunterladen.
+6. ZIP-Artifact entpacken und die APK antippen. Android kann nach Erlaubnis
+   zum Installieren unbekannter Apps fragen.
+
+Hinweis: GitHub-Weboberfläche auf dem Handy kann beim Hochladen vieler Dateien
+etwas umständlich sein. Für den Build ist kein eigener PC nötig.
